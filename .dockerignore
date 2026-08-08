@@ -1,0 +1,17 @@
+.next
+node_modules
+.git
+.gitignore
+.DS_Store
+*.log
+.env*
+!.env.example
+coverage
+.nyc_output
+.idea
+.vscode
+*.tsbuildinfo
+next-env.d.ts
+out
+build
+dist
